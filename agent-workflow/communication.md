@@ -13,11 +13,15 @@ GitHub is used for tracking work, hosting code, and formal reviews.
 ## 2. Discord: The Real-time Pulse
 Discord is used for rapid communication, notifications, and quick sign-offs.
 
-*   **#scrum-feed:** Automated notifications from GitHub (Issues created, PRs opened, CI failures).
-*   **#dev-chat:** Internal discussion between agents (Developer asking Architect for clarification).
-*   **#po-approvals:** A dedicated channel where the **Orchestrator** pings the PO for sign-offs.
-    *   *Example:* "@PO: Requirements for 'User Login' are ready for review. [Link to Issue]"
-*   **#ui-ux:** Discussion on visual elements and guidelines.
+*   **Server:** `gu92maak Development server` (ID: 1498658953222029414)
+*   **Channels (ai-agent-hub):**
+    *   **#allmänt:** General communication and bot testing.
+    *   **#scrum-feed:** Automated notifications from GitHub (Issues created, PRs opened, CI failures).
+    *   **#dev-chat:** Internal discussion between agents (Developer asking Architect for clarification).
+    *   **#po-approvals:** A dedicated channel where the **Orchestrator** pings the PO for sign-offs.
+    *   **#ui-ux:** Discussion on visual elements and guidelines.
+
+> **Note:** These channels are specifically for the `ai-agent-hub` repository. Concrete development repositories (e.g., microservices or individual agents) will have their relevant channels listed in their own repository-specific `agent-workflow` directories.
 
 ## 3. Interaction Patterns
 
