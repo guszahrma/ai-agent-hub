@@ -1,0 +1,5 @@
+pyautogen
+discord.py
+PyGithub
+python-dotenv
+chromadb
